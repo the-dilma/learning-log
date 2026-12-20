@@ -1,2 +1,13 @@
-# learning-log
-What I am learning 
+# 📓 Learning Log
+
+My daily notes on what I'm learning — AI/ML, statistics, software engineering and whatever I'm building.
+
+## Structure
+- `ai-ml/` — machine learning and statistics notes
+- `software-engineering/` — web dev, full stack, tools
+- `til/` — small "today I learned" bits
+
+## Entries
+| Date | Topic | Area |
+|---|---|---|
+| 2026-12-20 | [CNN basics](ai-ml/2026-12-20-cnn-basics.md) | AI/ML |
