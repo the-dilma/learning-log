@@ -12,3 +12,4 @@ My daily notes on what I'm learning — AI/ML, statistics, software engineering 
 |---|---|---|
 | 2026-12-20 | [CNN basics](ai-ml/2026-12-20-cnn-basics.md) | AI/ML |
 | 2026-12-22 | [Batch normalisation](ai-ml/2026-12-22-batch-normalisation.md) | AI/ML |
+| 2026-12-24 | [Batch norm vs layer norm](ai-ml/2026-12-24-batchnorm-vs-layernorm.md) | AI/ML |
