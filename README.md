@@ -15,3 +15,4 @@ My daily notes on what I'm learning — AI/ML, statistics, software engineering 
 | 2026-12-24 | [Batch norm vs layer norm](ai-ml/2026-12-24-batchnorm-vs-layernorm.md) | AI/ML |
 | 2026-12-25 | [WebSockets vs HTTP](software-engineering/2026-12-25-websockets-vs-http.md) | Software Engineering |
 | 2026-12-28 | [Wilcoxon signed-rank test](ai-ml/2026-12-28-wilcoxon-signed-rank-test.md) | AI/ML |
+| 2026-12-30 | [Multiple comparisons](ai-ml/2026-12-30-multiple-comparisons.md) | AI/ML |
