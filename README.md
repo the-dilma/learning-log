@@ -17,3 +17,4 @@ My daily notes on what I'm learning — AI/ML, statistics, software engineering 
 | 2026-12-28 | [Wilcoxon signed-rank test](ai-ml/2026-12-28-wilcoxon-signed-rank-test.md) | AI/ML |
 | 2026-12-30 | [Multiple comparisons](ai-ml/2026-12-30-multiple-comparisons.md) | AI/ML |
 | 2026-12-31 | [False discovery rate](ai-ml/2026-12-31-false-discovery-rate.md) | AI/ML |
+| 2026-12-31 | [WebSocket reconnection & Socket.IO](software-engineering/2026-12-31-websocket-reconnect-socketio.md) | Software Engineering |
